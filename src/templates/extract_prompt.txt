@@ -1,0 +1,3 @@
+Task: Extract structured facts from a single Kanban card.
+Output JSON with fields: id,title,one_line_summary,owner,status,blocked,blocker_description,estimate_hours,actual_hours,release,tags
+Example card follows in DATA_JSON when the prompt is invoked.
